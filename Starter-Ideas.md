@@ -1,5 +1,7 @@
 # Starter Ideas for the 2025 Hackathon
 
+All of these ideas were created by Logan Krouse and the WSU CECS Alumni Association, I just copied them here :p
+
 * [Escape the Maze (Game)](Starter-Ideas#Game)
 * [Collaborative Study Space (Web App)](Starter-Ideas#Web-App)
 * [Focus Desk (Desktop App](Starter-Ideas#Desktop-App)
