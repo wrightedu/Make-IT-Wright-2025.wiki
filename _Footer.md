@@ -13,10 +13,10 @@
 &nbsp;
 <img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2025/refs/heads/main/img/quantum_autonomy_llc_logo.jpeg" width="100"/>
 &nbsp;
-<img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2025/refs/heads/main/img/riverside-logo.png" width="100"/>
-&nbsp;
 <img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2025/refs/heads/main/img/scitecinc_logo.jpeg" width="100"/>
 &nbsp;
 <img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2025/refs/heads/main/img/spglobal_logo.jpeg" width="100"/>
+&nbsp;
+<img src="https://raw.githubusercontent.com/wrightedu/Make-IT-Wright-2025/refs/heads/main/img/riverside-logo.png" width="200"/>
 &nbsp;
 
